@@ -34,7 +34,6 @@ INSERT INTO cars (car_reg_no, model, category, color, price_per_day, fuel_type, 
 ('KA05MA5004', 'Maruti Vitara Brezza', 'SUV', 'Orange', 2800.00, 'Petrol', 'Manual', 5),
 ('KA05MA5005', 'Maruti Ertiga', 'SUV', 'Silver', 2600.00, 'Petrol', 'Manual', 7),
 ('KA05MA5006', 'Maruti Alto K10', 'Hatchback', 'White', 1200.00, 'Petrol', 'Manual', 5),
-
 -- Kia Cars
 ('KA06KI6001', 'Kia Seltos', 'SUV', 'Black', 4000.00, 'Petrol', 'Automatic', 5),
 ('KA06KI6002', 'Kia Sonet', 'SUV', 'White', 3400.00, 'Petrol', 'Manual', 5),
